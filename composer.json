@@ -1,0 +1,17 @@
+{
+    "name": "jawadahmed91/php-date-range-gaps",
+    "description": "Find missing reporting days within an inclusive calendar range.",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "scripts": {
+        "test": "@php tests.php",
+        "demo": "@php demo.php"
+    }
+}
